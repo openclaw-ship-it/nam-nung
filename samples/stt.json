@@ -1,0 +1,30 @@
+{
+  "text": "Xin chào các bạn, hôm nay mình chia sẻ một mẹo cực hay.",
+  "words": [
+    {"text": "Xin",   "start": 0.10, "end": 0.38, "type": "word"},
+    {"text": " ",     "start": 0.38, "end": 0.40, "type": "spacing"},
+    {"text": "chào",  "start": 0.40, "end": 0.78, "type": "word"},
+    {"text": " ",     "start": 0.78, "end": 0.80, "type": "spacing"},
+    {"text": "các",   "start": 0.80, "end": 1.05, "type": "word"},
+    {"text": " ",     "start": 1.05, "end": 1.07, "type": "spacing"},
+    {"text": "bạn,",  "start": 1.07, "end": 1.55, "type": "word"},
+    {"text": " ",     "start": 1.55, "end": 1.75, "type": "spacing"},
+    {"text": "hôm",   "start": 1.75, "end": 2.00, "type": "word"},
+    {"text": " ",     "start": 2.00, "end": 2.02, "type": "spacing"},
+    {"text": "nay",   "start": 2.02, "end": 2.30, "type": "word"},
+    {"text": " ",     "start": 2.30, "end": 2.32, "type": "spacing"},
+    {"text": "mình",  "start": 2.32, "end": 2.60, "type": "word"},
+    {"text": " ",     "start": 2.60, "end": 2.62, "type": "spacing"},
+    {"text": "chia",  "start": 2.62, "end": 2.90, "type": "word"},
+    {"text": " ",     "start": 2.90, "end": 2.92, "type": "spacing"},
+    {"text": "sẻ",    "start": 2.92, "end": 3.18, "type": "word"},
+    {"text": " ",     "start": 3.18, "end": 3.20, "type": "spacing"},
+    {"text": "một",   "start": 3.20, "end": 3.45, "type": "word"},
+    {"text": " ",     "start": 3.45, "end": 3.47, "type": "spacing"},
+    {"text": "mẹo",   "start": 3.47, "end": 3.75, "type": "word"},
+    {"text": " ",     "start": 3.75, "end": 3.77, "type": "spacing"},
+    {"text": "cực",   "start": 3.77, "end": 4.05, "type": "word"},
+    {"text": " ",     "start": 4.05, "end": 4.07, "type": "spacing"},
+    {"text": "hay.",  "start": 4.07, "end": 4.55, "type": "word"}
+  ]
+}

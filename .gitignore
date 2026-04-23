@@ -1,0 +1,13 @@
+.env
+.env.local
+*.log
+
+n8n/fonts/*.ttf
+n8n/fonts/*.otf
+
+/work/
+__pycache__/
+*.pyc
+.venv/
+
+.DS_Store

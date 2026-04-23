@@ -1,0 +1,2 @@
+Drop Vietnamese TTF/OTF fonts here (e.g. Be Vietnam Pro, Montserrat VN).
+They will be baked into the n8n image and usable by FFmpeg's ASS renderer.
