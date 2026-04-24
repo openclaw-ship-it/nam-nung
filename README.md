@@ -1,8 +1,15 @@
 # nam-nung
 
-Automation pipeline tạo video ngắn AI (9:16) bằng n8n.
+Repo cho brand **Namnung** (mỹ phẩm thảo dược — dầu gội bồ kết hà thủ ô chanh gừng bưởi, nguyên liệu organic từ Tây Nguyên).
 
-> Xem phân tích workflow gốc: [`ANALYSIS.md`](./ANALYSIS.md) · Schema DB: [`airtable/schema.md`](./airtable/schema.md)
+- 🌐 **Website plan**: [`docs/website/PLAN.md`](./docs/website/PLAN.md) · Wireframe: [`docs/website/WIREFRAME.md`](./docs/website/WIREFRAME.md)
+- 🎬 **Video marketing automation** (TikTok/Reels): [`ANALYSIS.md`](./ANALYSIS.md) · Schema: [`airtable/schema.md`](./airtable/schema.md)
+
+---
+
+## Video automation pipeline
+
+Automation tạo video ngắn AI (9:16) bằng n8n — dùng cho marketing content.
 
 ## Luồng
 
