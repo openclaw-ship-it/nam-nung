@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Rủ Chơi",
+    "slug": "ru-choi",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "ruchoi",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": false,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.ruchoi.app"
+    },
+    "android": {
+      "package": "com.ruchoi.app",
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "SUPABASE_URL": "",
+      "SUPABASE_ANON_KEY": ""
+    }
+  }
+}
