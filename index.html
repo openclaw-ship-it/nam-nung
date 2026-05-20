@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#ff6b35" />
+  <meta name="description" content="Nam Nung - ứng dụng web responsive" />
+  <title>Nam Nung</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <h1 class="app-title">Nam Nung</h1>
+    <button id="menuToggle" class="menu-toggle" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <nav id="appNav" class="app-nav" aria-hidden="true">
+    <a href="#home" class="nav-link active">Trang chủ</a>
+    <a href="#about" class="nav-link">Giới thiệu</a>
+    <a href="#status" class="nav-link">Trạng thái</a>
+  </nav>
+
+  <main class="app-main">
+    <section id="home" class="card">
+      <h2>Chào mừng</h2>
+      <p>Ứng dụng web responsive, hoạt động tốt trên mobile.</p>
+      <button id="pingBtn" class="primary-btn">Kiểm tra kết nối</button>
+      <p id="pingResult" class="status" aria-live="polite"></p>
+    </section>
+
+    <section id="status" class="card">
+      <h2>Trạng thái thiết bị</h2>
+      <ul class="status-list">
+        <li>Online: <span id="onlineStatus">—</span></li>
+        <li>Kích thước màn hình: <span id="screenSize">—</span></li>
+        <li>User agent: <span id="userAgent">—</span></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <small>&copy; <span id="year"></span> Nam Nung</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
